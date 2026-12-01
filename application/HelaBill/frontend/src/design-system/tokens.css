@@ -1,0 +1,83 @@
+/*
+ * HelaBill design tokens (blueprint §8). Provisional values calibrated from the phone
+ * reference; final values are colour-picked and contrast-checked at M2 sign-off.
+ * Every component reads these variables — never hard-code a colour, radius or space.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg-0: #1b2024;
+  --bg-1: #242a2f;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel-solid: #2a3136; /* solid fallback (reduced transparency / reduced effects) */
+  --panel-strong: rgba(255, 255, 255, 0.1);
+  --border: rgba(255, 255, 255, 0.08);
+  --panel-blur: 20px;
+
+  /* Text. --text-2 on --panel-solid ≈ 6.3:1; --text-3 is captions ≥ 14px only. */
+  --text-1: #f2f4f5;
+  --text-2: #a6afb6;
+  --text-3: #8a939a;
+
+  /* Accent: reserved for "the number that matters" and primary actions. */
+  --accent: #ff4d1a;
+  --accent-soft: rgba(255, 77, 26, 0.16);
+  --accent-text: #ff7a52; /* accent used as text on dark panels (≥ 4.5:1) */
+
+  /* Data viz neutrals */
+  --data-1: #5b646b;
+  --data-2: #3d454b;
+
+  /* Status — always paired with an icon and words. Danger is pink-red, not the accent. */
+  --ok: #3ccb7f;
+  --warn: #f2b33d;
+  --danger: #ff5c85;
+
+  /* Radius */
+  --radius-card: 22px;
+  --radius-control: 14px;
+  --radius-icon: 12px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur: 180ms;
+
+  /* Layout */
+  --sidebar-w: 248px;
+  --rail-w: 88px;
+  --bottom-bar-h: 68px;
+  --content-max: 1280px;
+
+  --font-sans: "Inter", "Noto Sans Sinhala", "Noto Sans Tamil", system-ui, sans-serif;
+}
+
+/*
+ * Note on --text-3: the blueprint proposes #6E777F, which is ~3.6:1 on the solid panel and
+ * fails WCAG AA for normal text. It is lifted to #8A939A (~4.9:1) pending design sign-off.
+ */
+
+/* Solid panels when transparency is unwanted (§8 restraint rules, accessibility). */
+@media (prefers-reduced-transparency: reduce) {
+  :root {
+    --panel: var(--panel-solid);
+    --panel-blur: 0px;
+  }
+}
+:root[data-effects="reduced"] {
+  --panel: var(--panel-solid);
+  --panel-blur: 0px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}
+
+/* Sinhala and Tamil get +2px line height (§8 type scale). */
+:root:lang(si),
+:root:lang(ta) {
+  --lh-bump: 2px;
+}

@@ -1,0 +1,36 @@
+# TEST FIXTURE — NOT AN OFFICIAL TARIFF.
+id: TEST-DOMESTIC-B
+category: DOMESTIC
+effective_from: 2026-01-01
+effective_to: null
+source:
+  title: "Test fixture B (synthetic, not PUCSL)"
+  url: "about:test-fixture"
+  pages: "fixture"
+  retrieved: 2026-11-29
+base_period_days: 30
+regimes:
+  - id: low
+    applies_when: { max_kwh: 60 }
+    blocks:
+      - { from: 0,  to: 30, energy_rate: "6.00",  fixed_charge: "120.00" }
+      - { from: 30, to: 60, energy_rate: "11.00", fixed_charge: "240.00" }
+  - id: high
+    applies_when: { min_kwh_exclusive: 60 }
+    blocks:
+      - { from: 0,   to: 60,   energy_rate: "22.00", fixed_charge: "450.00" }
+      - { from: 60,  to: 90,   energy_rate: "27.00", fixed_charge: "450.00" }
+      - { from: 90,  to: 120,  energy_rate: "33.00", fixed_charge: "1100.00" }
+      - { from: 120, to: 180,  energy_rate: "50.00", fixed_charge: "1600.00" }
+      - { from: 180, to: null, energy_rate: "70.00", fixed_charge: "2200.00" }
+levies: []
+policies:
+  period_scaling: scale_block_limits_by_days_over_30
+  fixed_charge_rule: highest_block_reached
+  fixed_charge_proration: none
+  line_rounding: half_up_2dp
+  cross_version_split: pro_rata_units_by_days
+verification:
+  status: verified
+  checked_by: test-fixture
+  policies_verified: [period_scaling, fixed_charge_rule, fixed_charge_proration, line_rounding, cross_version_split]

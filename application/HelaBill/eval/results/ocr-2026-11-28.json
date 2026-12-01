@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-28T22:27:32.424007+00:00",
+  "kinds": {
+    "pdf": {
+      "files": 20,
+      "field_accuracy": {
+        "account_number": 1.0,
+        "arrears": 1.0,
+        "billing_days": 1.0,
+        "curr_reading": 1.0,
+        "due_date": 1.0,
+        "energy_charge": 1.0,
+        "fixed_charge": 1.0,
+        "period_end": 1.0,
+        "period_start": 1.0,
+        "prev_reading": 1.0,
+        "sscl": 1.0,
+        "tariff_category": 1.0,
+        "total_payable": 1.0,
+        "units_kwh": 1.0
+      },
+      "key_silent_error_rate": 0.0,
+      "key_flagged_for_review_rate": 0.0
+    },
+    "photo_clean": {
+      "files": 20,
+      "field_accuracy": {
+        "account_number": 1.0,
+        "arrears": 1.0,
+        "billing_days": 0.95,
+        "curr_reading": 1.0,
+        "due_date": 1.0,
+        "energy_charge": 1.0,
+        "fixed_charge": 1.0,
+        "period_end": 1.0,
+        "period_start": 1.0,
+        "prev_reading": 1.0,
+        "sscl": 1.0,
+        "tariff_category": 1.0,
+        "total_payable": 1.0,
+        "units_kwh": 1.0
+      },
+      "key_silent_error_rate": 0.0,
+      "key_flagged_for_review_rate": 0.475
+    },
+    "photo_degraded": {
+      "files": 20,
+      "field_accuracy": {
+        "account_number": 0.25,
+        "arrears": 0.45,
+        "billing_days": 0.2,
+        "curr_reading": 0.3,
+        "due_date": 0.25,
+        "energy_charge": 0.35,
+        "fixed_charge": 0.3,
+        "period_end": 0.4,
+        "period_start": 0.3,
+        "prev_reading": 0.25,
+        "sscl": 0.45,
+        "tariff_category": 0.25,
+        "total_payable": 0.3,
+        "units_kwh": 0.25
+      },
+      "key_silent_error_rate": 0.0,
+      "key_flagged_for_review_rate": 0.8167
+    }
+  },
+  "skipped": {}
+}

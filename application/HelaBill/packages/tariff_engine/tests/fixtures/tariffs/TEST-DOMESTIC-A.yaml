@@ -1,0 +1,38 @@
+# TEST FIXTURE — NOT AN OFFICIAL TARIFF.
+# Round, made-up rates used only to test the engine's arithmetic and policies.
+id: TEST-DOMESTIC-A
+category: DOMESTIC
+effective_from: 2025-01-01
+effective_to: 2026-01-01
+source:
+  title: "Test fixture A (synthetic, not PUCSL)"
+  url: "about:test-fixture"
+  pages: "fixture"
+  retrieved: 2026-11-29
+base_period_days: 30
+regimes:
+  - id: low
+    applies_when: { max_kwh: 60 }
+    blocks:
+      - { from: 0,  to: 30, energy_rate: "5.00",  fixed_charge: "100.00" }
+      - { from: 30, to: 60, energy_rate: "10.00", fixed_charge: "200.00" }
+  - id: high
+    applies_when: { min_kwh_exclusive: 60 }
+    blocks:
+      - { from: 0,   to: 60,   energy_rate: "20.00", fixed_charge: "400.00" }
+      - { from: 60,  to: 90,   energy_rate: "25.00", fixed_charge: "400.00" }
+      - { from: 90,  to: 120,  energy_rate: "30.00", fixed_charge: "1000.00" }
+      - { from: 120, to: 180,  energy_rate: "45.00", fixed_charge: "1500.00" }
+      - { from: 180, to: null, energy_rate: "60.00", fixed_charge: "2000.00" }
+levies:
+  - { id: SSCL, rate: "0.025", base: energy_plus_fixed }
+policies:
+  period_scaling: scale_block_limits_by_days_over_30
+  fixed_charge_rule: highest_block_reached
+  fixed_charge_proration: none
+  line_rounding: half_up_2dp
+  cross_version_split: pro_rata_units_by_days
+verification:
+  status: verified
+  checked_by: test-fixture
+  policies_verified: [period_scaling, fixed_charge_rule, fixed_charge_proration, line_rounding, cross_version_split]

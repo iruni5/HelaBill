@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-11-28T22:22:26.014990+00:00",
+  "retrieval_mode": "keyword",
+  "hit_at_6": 0.875,
+  "refusal_accuracy": 1.0,
+  "answerable": 16,
+  "unanswerable": 4,
+  "rows": [
+    {
+      "q": "What is the energy charge for domestic consumption above 180 kWh?",
+      "expect": "Annex 2 — Approved Tariff Table, May 2026",
+      "top": [
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)",
+        "Annex 2 — Approved Tariff Table, October 2025",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)"
+      ],
+      "ok": true
+    },
+    {
+      "q": "Domestic block 1 0-30 kWh fixed charge",
+      "expect": "Annex 2 — Approved Tariff Table, May 2026",
+      "top": [
+        "Annex 2 — Approved Tariff Table, October 2025",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)"
+      ],
+      "ok": true
+    },
+    {
+      "q": "tariff table for a 30 day billing cycle",
+      "expect": "Annex 2 — Approved Tariff Table, May 2026",
+      "top": [
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)",
+        "Annex 2 — Approved Tariff Table, October 2025"
+      ],
+      "ok": true
+    },
+    {
+      "q": "Domestic time of use peak rate",
+      "expect": "Annex 2 — Approved Tariff Table, May 2026",
+      "top": [
+        "Annex 2 — Approved Tariff Table, October 2025",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)",
+        "How HelaBill calculates a domestic bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "October 2025 domestic tariff 61-90 kWh",
+      "expect": "Annex 2 — Approved Tariff Table, October 2025",
+      "top": [
+        "Annex 2 — Approved Tariff Table, October 2025"
+      ],
+      "ok": true
+    },
+    {
+      "q": "religious and charitable tariff blocks",
+      "expect": "Annex 2 — Approved Tariff Table, May 2026",
+      "top": [
+        "Annex 2 — Approved Tariff Table, October 2025",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)"
+      ],
+      "ok": true
+    },
+    {
+      "q": "How does HelaBill choose the fixed charge?",
+      "expect": "How HelaBill calculates a domestic bill",
+      "top": [
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)",
+        "Annex 2 — Approved Tariff Table, October 2025",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)"
+      ],
+      "ok": true
+    },
+    {
+      "q": "Why is my printed total higher than HelaBill's calculation? levy",
+      "expect": "How HelaBill calculates a domestic bill",
+      "top": [
+        "How HelaBill calculates a domestic bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "What happens when a bill is longer than 30 days?",
+      "expect": "How HelaBill calculates a domestic bill",
+      "top": [
+        "Reading your electricity bill"
+      ],
+      "ok": false
+    },
+    {
+      "q": "Why can a small increase in units cause a large increase in the bill?",
+      "expect": "How HelaBill calculates a domestic bill",
+      "top": [
+        "How HelaBill calculates a domestic bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "When is a result labelled an estimate?",
+      "expect": "How HelaBill calculates a domestic bill",
+      "top": [
+        "How HelaBill calculates a domestic bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "How are units consumed calculated from meter readings?",
+      "expect": "Reading your electricity bill",
+      "top": [
+        "Reading your electricity bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "What are arrears on my bill?",
+      "expect": "Reading your electricity bill",
+      "top": [
+        "Reading your electricity bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "meter rolled over present reading lower than previous",
+      "expect": "Reading your electricity bill",
+      "top": [
+        "Reading your electricity bill"
+      ],
+      "ok": true
+    },
+    {
+      "q": "tips to save electricity",
+      "expect": "Reading your electricity bill",
+      "top": [],
+      "ok": false
+    },
+    {
+      "q": "What does the fixed charge on my bill mean?",
+      "expect": "Reading your electricity bill",
+      "top": [
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)",
+        "Annex 2 — Approved Tariff Table, October 2025",
+        "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)"
+      ],
+      "ok": true
+    },
+    {
+      "q": "Who is the president of Sri Lanka?",
+      "expect": null,
+      "top": [],
+      "ok": true
+    },
+    {
+      "q": "How do I pay my water bill?",
+      "expect": null,
+      "top": [],
+      "ok": true
+    },
+    {
+      "q": "Solar net metering export rate",
+      "expect": null,
+      "top": [],
+      "ok": true
+    },
+    {
+      "q": "Can HelaBill disconnect my electricity?",
+      "expect": null,
+      "top": [],
+      "ok": true
+    }
+  ]
+}

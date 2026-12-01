@@ -1,0 +1,52 @@
+# Approved knowledge sources (blueprint §7). Random web articles are never ingested.
+#
+# * Official sources are listed by URL only; their files are NOT stored in Git. An admin downloads
+#   each file and ingests it with the admin API (POST /api/v1/admin/knowledge/documents) or
+#   `uv run python -m app.rag.cli --file <path> --id <entry id>`.
+# * HelaBill explainers (publisher: HelaBill) live in data/kb/explainers and are clearly labelled
+#   as not official. `uv run python -m app.rag.cli --explainers` ingests them.
+sources:
+  - id: pucsl-tariff-table-2026-05
+    title: "Annex 2 — Approved Tariff Table, May 2026 (30-day billing cycle)"
+    publisher: PUCSL
+    doc_type: tariff_schedule
+    language: en
+    published_on: 2026-05-11
+    effective_from: 2026-05-11
+    url: https://www.pucsl.gov.lk/wp-content/uploads/2026/05/Annex-2-Approved-Tariff-Tabel_May-2026.pdf
+  - id: pucsl-tariff-decision-2026-05
+    title: "Full Decision on Electricity Tariffs, May 2026"
+    publisher: PUCSL
+    doc_type: tariff_decision
+    language: en
+    published_on: 2026-05-11
+    url: https://www.pucsl.gov.lk/wp-content/uploads/2026/05/Full-Final_Decision-on-Electricity-Tariffs-May-2026.pdf
+  - id: pucsl-tariff-decision-2026-07
+    title: "Decision on Electricity Tariffs, July 2026 (continue existing tariffs)"
+    publisher: PUCSL
+    doc_type: tariff_decision
+    language: en
+    url: https://www.pucsl.gov.lk/wp-content/uploads/2026/07/Full-Decision-on-Electricity-Tariffs-July-2026.pdf
+  - id: pucsl-tariff-table-2025-10
+    title: "Annex 2 — Approved Tariff Table, October 2025"
+    publisher: PUCSL
+    doc_type: tariff_schedule
+    language: en
+    published_on: 2025-10-15
+    effective_from: 2025-10-15
+    effective_to: 2026-04-01
+    url: https://www.pucsl.gov.lk/wp-content/uploads/2025/10/Annex-2-Approved-Tariff-Table.pdf
+  - id: helabill-how-calculated
+    title: "How HelaBill calculates a domestic bill"
+    publisher: HelaBill
+    doc_type: explainer
+    language: en
+    local_path: kb/explainers/how-helabill-calculates.md
+    url: about:helabill-explainer/how-helabill-calculates
+  - id: helabill-reading-your-bill
+    title: "Reading your electricity bill"
+    publisher: HelaBill
+    doc_type: explainer
+    language: en
+    local_path: kb/explainers/reading-your-bill.md
+    url: about:helabill-explainer/reading-your-bill
