@@ -1,0 +1,49 @@
+# STATUS: DRAFT — machine-extracted, NOT YET VERIFIED BY A HUMAN.
+# Values were read by Claude Code on 2026-11-29 from the column "Approved Tariff, Effective
+# from 11th May 2026" of the PUCSL PDF below. This revision adds a third regime for
+# consumption above 180 kWh per month. Per blueprint §6 the July 2026 and November 2026
+# decisions continued these tariffs (not machine-verified here).
+id: LK-DOMESTIC-2026-05-11
+category: DOMESTIC
+effective_from: 2026-05-11
+effective_to: null
+source:
+  title: "PUCSL Annex 2 — Approved Tariff Table, May 2026 (Tariff Table for a 30 Day Billing Cycle)"
+  url: https://www.pucsl.gov.lk/wp-content/uploads/2026/05/Annex-2-Approved-Tariff-Tabel_May-2026.pdf
+  pages: "1"
+  retrieved: 2026-11-29
+  sha256: 68ed6d66417cf031208da172ce09a8ef62c9fa99a318f12ece66c11615135a55
+base_period_days: 30
+regimes:
+  - id: upto_60
+    applies_when: { max_kwh: 60 }            # "Consumption 0-60 kWh per month"
+    blocks:
+      - { from: 0,  to: 30, energy_rate: "5.00", fixed_charge: "80.00" }
+      - { from: 30, to: 60, energy_rate: "9.00", fixed_charge: "210.00" }
+  - id: from_60_to_180
+    applies_when: { min_kwh_exclusive: 60, max_kwh: 180 }   # "Consumption above 60-180 kWh per month"
+    blocks:
+      - { from: 0,   to: 60,  energy_rate: "14.00", fixed_charge: "0.00" }   # PDF shows "-"
+      - { from: 60,  to: 90,  energy_rate: "20.00", fixed_charge: "400.00" }
+      - { from: 90,  to: 120, energy_rate: "28.00", fixed_charge: "1000.00" }
+      - { from: 120, to: 180, energy_rate: "44.00", fixed_charge: "1500.00" }
+  - id: above_180
+    applies_when: { min_kwh_exclusive: 180 } # "Consumption above 180 kWh per month"
+    blocks:
+      - { from: 0,   to: 180,  energy_rate: "32.50",  fixed_charge: "0.00" }  # PDF shows "-"
+      - { from: 180, to: null, energy_rate: "100.00", fixed_charge: "2500.00" }
+levies: []
+advisories: [LEVIES_UNVERIFIED]
+policies:
+  period_scaling: scale_block_limits_by_days_over_30
+  fixed_charge_rule: highest_block_reached
+  fixed_charge_proration: none
+  line_rounding: half_up_2dp
+  cross_version_split: pro_rata_units_by_days
+verification:
+  status: draft
+  checked_by: null
+  policies_verified: []
+  checklist: [rates_match_pdf, block_edges_match_pdf, golden_cases_pass]
+notes: >-
+  31 Jul 2026 and 10 Nov 2026 PUCSL decisions: continue existing tariffs (blueprint §6).

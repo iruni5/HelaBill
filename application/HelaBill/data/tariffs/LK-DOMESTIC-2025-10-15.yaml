@@ -1,0 +1,46 @@
+# STATUS: DRAFT — machine-extracted, NOT YET VERIFIED BY A HUMAN.
+# Values were read by Claude Code on 2026-11-29 from the official PUCSL PDF below using
+# PyMuPDF word positions (column = "Approved Tariff, Effective from 15th October 2025").
+# Before marking this version "verified", check every rate and block edge against the PDF
+# (checklist below) and record who checked it. Until then the app treats results as estimates.
+id: LK-DOMESTIC-2025-10-15
+category: DOMESTIC
+effective_from: 2025-10-15
+effective_to: 2026-04-01   # superseded by the Q2 2026 revision (blueprint §6)
+source:
+  title: "PUCSL Annex 2 — Approved Tariff Table (Tariff Table for a 30 Day Billing Cycle), October 2025"
+  url: https://www.pucsl.gov.lk/wp-content/uploads/2025/10/Annex-2-Approved-Tariff-Table.pdf
+  pages: "1"
+  retrieved: 2026-11-29
+  sha256: 4461685fa874aac1e6e99e381a0ac29786d22ea71e62271c9c0832fc117727c5
+base_period_days: 30   # PDF heading: "Tariff Table for a 30 Day Billing Cycle"
+regimes:
+  - id: upto_60
+    applies_when: { max_kwh: 60 }          # "Consumption 0-60 kWh per month"
+    blocks:
+      - { from: 0,  to: 30, energy_rate: "4.50", fixed_charge: "80.00" }
+      - { from: 30, to: 60, energy_rate: "8.00", fixed_charge: "210.00" }
+  - id: above_60
+    applies_when: { min_kwh_exclusive: 60 } # "Consumption above 60kWh per month"
+    blocks:
+      - { from: 0,   to: 60,   energy_rate: "12.75", fixed_charge: "0.00" }   # PDF shows "-"
+      - { from: 60,  to: 90,   energy_rate: "18.50", fixed_charge: "400.00" }
+      - { from: 90,  to: 120,  energy_rate: "24.00", fixed_charge: "1000.00" }
+      - { from: 120, to: 180,  energy_rate: "41.00", fixed_charge: "1500.00" }
+      - { from: 180, to: null, energy_rate: "61.00", fixed_charge: "2100.00" }
+levies: []   # The tariff table does not state SSCL or other taxes; see advisories.
+advisories: [LEVIES_UNVERIFIED]
+policies:                    # every policy is UNVERIFIED (blueprint §6)
+  period_scaling: scale_block_limits_by_days_over_30
+  fixed_charge_rule: highest_block_reached
+  fixed_charge_proration: none
+  line_rounding: half_up_2dp
+  cross_version_split: pro_rata_units_by_days
+verification:
+  status: draft
+  checked_by: null
+  policies_verified: []
+  checklist: [rates_match_pdf, block_edges_match_pdf, golden_cases_pass]
+notes: >-
+  Block edges are written as half-open intervals: the PDF's "31-60 kWh" is from 30 to 60.
+  A "-" fixed charge in the PDF is recorded as 0.00.

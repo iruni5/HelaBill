@@ -1,0 +1,77 @@
+# Layout for CEB domestic bills / e-bills (English labels).
+# STATUS: PROVISIONAL. No real CEB bill was available while this was written (blueprint C7),
+# so these anchors are typical CEB English labels, NOT confirmed against real samples. Sinhala
+# anchors are placeholders "to be confirmed against real samples" (blueprint §5). Adding a real
+# sample later only needs edits here, no code change.
+id: ceb_ebill_v1
+utility: CEB
+status: provisional
+anchors_required: 4
+detect_anchors: ["account no", "previous reading", "present reading", "units", "tariff",
+                 "fixed charge", "total payable", "due date", "ceylon electricity"]
+fields:
+  account_number:
+    anchors: ["Account No", "Account Number", "ගිණුම් අංකය"]
+    position: right
+    type: account
+  billing_period:
+    anchors: ["Billing Period", "Bill Period"]
+    position: right
+    type: date_range
+    targets: [period_start, period_end]
+  period_start:
+    anchors: ["Previous Reading Date", "Last Reading Date", "From Date"]
+    position: right
+    type: date
+  period_end:
+    anchors: ["Present Reading Date", "Current Reading Date", "Reading Date", "To Date"]
+    position: right
+    type: date
+  billing_days:
+    anchors: ["No. of Days", "No of Days", "Billing Days", "Days"]
+    position: right
+    type: int
+    pattern: '^\d{1,3}$'
+  prev_reading:
+    anchors: ["Previous Reading", "Prev. Reading", "Last Reading"]
+    position: right
+    type: int
+    pattern: '^\d{1,7}$'
+  curr_reading:
+    anchors: ["Present Reading", "Current Reading"]
+    position: right
+    type: int
+    pattern: '^\d{1,7}$'
+  units_kwh:
+    anchors: ["Units Consumed", "Units (kWh)", "Units", "ඒකක"]
+    position: right_or_below
+    type: number
+    pattern: '^\d{1,5}(\.\d{1,2})?$'
+  tariff_category:
+    anchors: ["Tariff Category", "Tariff"]
+    position: right
+    type: category
+  energy_charge:
+    anchors: ["Energy Charge", "Charge for Units", "Usage Charge"]
+    position: right
+    type: money
+  fixed_charge:
+    anchors: ["Fixed Charge"]
+    position: right
+    type: money
+  sscl:
+    anchors: ["SSCL", "Social Security Contribution Levy"]
+    position: right
+    type: money
+  arrears:
+    anchors: ["Arrears", "Balance B/F", "Previous Balance"]
+    position: right
+    type: money
+  total_payable:
+    anchors: ["Total Payable", "Total Amount Payable", "Amount Payable", "Total Due"]
+    position: right
+    type: money
+  due_date:
+    anchors: ["Due Date", "Pay Before", "Last Date for Payment"]
+    position: right
+    type: date

@@ -1,0 +1,21 @@
+# Local development database only (Postgres 16 + pgvector).
+# Production uses Supabase Postgres (see README). Data lives in a Docker-managed volume.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: helabill-postgres
+    environment:
+      POSTGRES_USER: helabill
+      POSTGRES_PASSWORD: helabill_dev_only
+      POSTGRES_DB: helabill
+    ports:
+      - "5433:5432"
+    volumes:
+      - helabill_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U helabill"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+volumes:
+  helabill_pgdata:

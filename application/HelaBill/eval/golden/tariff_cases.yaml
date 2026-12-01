@@ -1,0 +1,415 @@
+description: Golden cases against the TEST FIXTURE tariffs (NOT PUCSL rates). Expected totals were produced by an independent
+  integer-cent reference script; a subset is re-derived by hand in packages/tariff_engine/tests/test_engine.py. Real PUCSL golden cases are pending
+  hand-transcription and user verification (see docs/checklist.md).
+cases:
+- id: A30-0
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '0'
+  expected_total: '102.50'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-1
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '1'
+  expected_total: '107.63'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-29
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '29'
+  expected_total: '251.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-30
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '30'
+  expected_total: '256.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-31
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '31'
+  expected_total: '369.00'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-59
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '59'
+  expected_total: '656.00'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-60
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '60'
+  expected_total: '666.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-61
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '61'
+  expected_total: '1665.63'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-89
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '89'
+  expected_total: '2383.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-90
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '90'
+  expected_total: '2408.75'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-91
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '91'
+  expected_total: '3054.50'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-119
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '119'
+  expected_total: '3915.50'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-120
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '120'
+  expected_total: '3946.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-121
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '121'
+  expected_total: '4504.88'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-179
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '179'
+  expected_total: '7180.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-180
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '180'
+  expected_total: '7226.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-181
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '181'
+  expected_total: '7800.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-300
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '300'
+  expected_total: '15118.75'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-1000
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '1000'
+  expected_total: '58168.75'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: A30-3000
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '3000'
+  expected_total: '181168.75'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 30-day period, version A
+- id: B30-0
+  period_start: '2026-06-01'
+  period_end: '2026-07-01'
+  units_kwh: '0'
+  expected_total: '120.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: 30-day period, version B
+- id: B30-30
+  period_start: '2026-06-01'
+  period_end: '2026-07-01'
+  units_kwh: '30'
+  expected_total: '300.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: 30-day period, version B
+- id: B30-60
+  period_start: '2026-06-01'
+  period_end: '2026-07-01'
+  units_kwh: '60'
+  expected_total: '750.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: 30-day period, version B
+- id: B30-61
+  period_start: '2026-06-01'
+  period_end: '2026-07-01'
+  units_kwh: '61'
+  expected_total: '1797.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: 30-day period, version B
+- id: B30-150
+  period_start: '2026-06-01'
+  period_end: '2026-07-01'
+  units_kwh: '150'
+  expected_total: '6220.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: 30-day period, version B
+- id: B30-250
+  period_start: '2026-06-01'
+  period_end: '2026-07-01'
+  units_kwh: '250'
+  expected_total: '13220.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: 30-day period, version B
+- id: A1d-45
+  period_start: '2025-05-10'
+  period_end: '2025-05-11'
+  units_kwh: '45'
+  expected_total: '4638.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 1-day period, version A
+- id: A1d-62
+  period_start: '2025-05-10'
+  period_end: '2025-05-11'
+  units_kwh: '62'
+  expected_total: '5683.63'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 1-day period, version A
+- id: A1d-130
+  period_start: '2025-05-10'
+  period_end: '2025-05-11'
+  units_kwh: '130'
+  expected_total: '9865.63'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 1-day period, version A
+- id: A27d-45
+  period_start: '2025-02-01'
+  period_end: '2025-02-28'
+  units_kwh: '45'
+  expected_total: '527.88'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 27-day period, version A
+- id: A27d-62
+  period_start: '2025-02-01'
+  period_end: '2025-02-28'
+  units_kwh: '62'
+  expected_total: '1722.00'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 27-day period, version A
+- id: A27d-130
+  period_start: '2025-02-01'
+  period_end: '2025-02-28'
+  units_kwh: '130'
+  expected_total: '5181.38'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 27-day period, version A
+- id: A31d-45
+  period_start: '2025-05-01'
+  period_end: '2025-06-01'
+  units_kwh: '45'
+  expected_total: '507.38'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 31-day period, version A
+- id: A31d-62
+  period_start: '2025-05-01'
+  period_end: '2025-06-01'
+  units_kwh: '62'
+  expected_total: '681.63'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 31-day period, version A
+- id: A31d-130
+  period_start: '2025-05-01'
+  period_end: '2025-06-01'
+  units_kwh: '130'
+  expected_total: '4832.88'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 31-day period, version A
+- id: A35d-45
+  period_start: '2025-05-01'
+  period_end: '2025-06-05'
+  units_kwh: '45'
+  expected_total: '486.88'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 35-day period, version A
+- id: A35d-62
+  period_start: '2025-05-01'
+  period_end: '2025-06-05'
+  units_kwh: '62'
+  expected_total: '661.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 35-day period, version A
+- id: A35d-130
+  period_start: '2025-05-01'
+  period_end: '2025-06-05'
+  units_kwh: '130'
+  expected_total: '4125.63'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 35-day period, version A
+- id: A60d-45
+  period_start: '2025-05-01'
+  period_end: '2025-06-30'
+  units_kwh: '45'
+  expected_total: '333.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 60-day period, version A
+- id: A60d-62
+  period_start: '2025-05-01'
+  period_end: '2025-06-30'
+  units_kwh: '62'
+  expected_total: '533.00'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 60-day period, version A
+- id: A60d-130
+  period_start: '2025-05-01'
+  period_end: '2025-06-30'
+  units_kwh: '130'
+  expected_total: '3126.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 60-day period, version A
+- id: A120d-45
+  period_start: '2025-05-01'
+  period_end: '2025-08-29'
+  units_kwh: '45'
+  expected_total: '333.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 120-day period, version A
+- id: A120d-62
+  period_start: '2025-05-01'
+  period_end: '2025-08-29'
+  units_kwh: '62'
+  expected_total: '420.25'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 120-day period, version A
+- id: A120d-130
+  period_start: '2025-05-01'
+  period_end: '2025-08-29'
+  units_kwh: '130'
+  expected_total: '922.50'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: 120-day period, version A
+- id: B-leap-58
+  period_start: '2028-02-01'
+  period_end: '2028-03-01'
+  units_kwh: '58'
+  expected_total: '733.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: leap-year February (29 days)
+- id: B-leap-59
+  period_start: '2028-02-01'
+  period_end: '2028-03-01'
+  units_kwh: '59'
+  expected_total: '1753.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: leap-year February (29 days)
+- id: B-leap-60
+  period_start: '2028-02-01'
+  period_end: '2028-03-01'
+  units_kwh: '60'
+  expected_total: '1780.00'
+  expected_versions:
+  - TEST-DOMESTIC-B
+  note: leap-year February (29 days)
+- id: AB-split-40
+  period_start: '2025-12-17'
+  period_end: '2026-01-16'
+  units_kwh: '40'
+  expected_total: '718.13'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  - TEST-DOMESTIC-B
+  note: period crosses 2026-01-01
+- id: AB-split-75
+  period_start: '2025-12-17'
+  period_end: '2026-01-16'
+  units_kwh: '75'
+  expected_total: '2529.69'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  - TEST-DOMESTIC-B
+  note: period crosses 2026-01-01
+- id: AB-split-200
+  period_start: '2025-12-17'
+  period_end: '2026-01-16'
+  units_kwh: '200'
+  expected_total: '11469.38'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  - TEST-DOMESTIC-B
+  note: period crosses 2026-01-01
+- id: A30-frac
+  period_start: '2025-03-01'
+  period_end: '2025-03-31'
+  units_kwh: '45.55'
+  expected_total: '518.14'
+  expected_versions:
+  - TEST-DOMESTIC-A
+  note: fractional units
